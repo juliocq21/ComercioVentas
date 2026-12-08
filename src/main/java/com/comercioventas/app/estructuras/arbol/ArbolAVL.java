@@ -6,6 +6,7 @@ import com.comercioventas.app.estructuras.Arreglos;
  * Árbol AVL (árbol binario de búsqueda auto-balanceado) con clave de texto.
  * Insertar, buscar y eliminar son O(log n). Se usa como índice de productos por ID.
  */
+
 public class ArbolAVL<V> {
     private static class Nodo<V> {
         String clave;
