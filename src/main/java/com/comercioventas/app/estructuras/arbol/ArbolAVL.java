@@ -26,14 +26,7 @@ public class ArbolAVL<V> {
     private int factor(Nodo<V> n) { return n == null ? 0 : altura(n.izq) - altura(n.der); }
     private void actualizar(Nodo<V> n) { n.altura = 1 + Math.max(altura(n.izq), altura(n.der)); }
 
-    private Nodo<V> rotarDerecha(Nodo<V> y) {
-        Nodo<V> x = y.izq;
-        y.izq = x.der;
-        x.der = y;
-        actualizar(y);
-        actualizar(x);
-        return x;
-    }
+
 
     private Nodo<V> rotarIzquierda(Nodo<V> x) {
         Nodo<V> y = x.der;
